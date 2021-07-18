@@ -11,3 +11,4 @@ In terminal just type "python FDSNGUI.py" and that's it!
 
 Screenshot
 
+![](https://github.com/saeedsltm/FDSNW-GUI/blob/main/FDSNW-GUI.png?raw=true)
