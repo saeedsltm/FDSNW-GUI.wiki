@@ -1,6 +1,6 @@
 Welcome to the FDSNW-GUI wiki!
 
-## prerequisites:
+## Pre-requisites:
 
 Obspy (1.2+)
 PyQt5 (5.12.3)
